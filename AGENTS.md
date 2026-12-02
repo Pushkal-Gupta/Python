@@ -9,7 +9,7 @@ Pure Python programs focused on algorithms and logic. Currently one: `Solitaire.
 Python 3, nothing to install.
 
 ```bash
-python Solitaire.py          # run the game (capital S; the README says solitaire.py)
+python Solitaire.py          # run the game (capital S)
 python -m py_compile Solitaire.py   # quick syntax check
 ```
 

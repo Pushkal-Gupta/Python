@@ -24,7 +24,7 @@ cd Python
 python Solitaire.py
 ```
 
-Note that the file is `Solitaire.py` with a capital S. The README's `python solitaire.py` only works on case-insensitive file systems.
+The file is `Solitaire.py` with a capital S; on Linux and other case-sensitive systems the name must match exactly.
 
 ## Checking a change
 

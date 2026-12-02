@@ -8,7 +8,7 @@ Currently, the repository includes a complete **command-line implementation of K
 
 ## Solitaire (Klondike)
 
-`solitaire.py` is a terminal-based version of Klondike Solitaire that demonstrates how game rules and state can be modeled cleanly in Python.
+`Solitaire.py` is a terminal-based version of Klondike Solitaire that demonstrates how game rules and state can be modeled cleanly in Python.
 
 It showcases:
 - Object-oriented design
@@ -23,7 +23,7 @@ No external libraries are used.
 ## How to Run
 
 ```bash
-python solitaire.py
+python Solitaire.py
 ```
 
 Follow the on-screen instructions to play.
